@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4.1.0" />
+  <link rel="stylesheet" href="styles.css?v=4.1.1" />
 </head>
 <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KRRG2G3N" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -120,11 +120,7 @@
         </dl>
       </div>
       <div class="contact-form-card reveal">
-        <form class="contact-form" action="https://formsubmit.co/beautylodgebyanna@gmail.com" method="POST">
-          <input type="hidden" name="_subject" value="New Permanent Jewelry Event Inquiry" />
-          <input type="hidden" name="_template" value="table" />
-          <input type="hidden" name="_next" value="https://www.beautylodgebyanna.com/contact-success.html" />
-          <input type="hidden" name="_autoresponse" value="Thank you for contacting Beauty Lodge by Anna about a permanent jewelry event. We received your inquiry and will follow up as soon as possible." />
+        <form class="contact-form" action="mailto:beautylodgebyanna@gmail.com" method="GET" data-mail-subject="New Permanent Jewelry Event Inquiry">
           <input type="hidden" name="service" value="Permanent Jewelry Party / Pop-Up" />
           <input class="contact-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="contact-field-row">
@@ -146,8 +142,8 @@
           </div>
           <label class="contact-field"><span>Tell us about the event <strong>*</strong></span><textarea name="message" rows="7" required placeholder="What are you celebrating or hosting? Share anything Anna should know about the setup, timing, or audience."></textarea></label>
           <label class="contact-consent"><input type="checkbox" name="consent" value="Yes" required /><span>I understand this is an inquiry and does not confirm an event date.</span></label>
-          <button class="btn btn-primary contact-submit" type="submit">Send Event Inquiry</button>
-          <p class="contact-form-note">Your inquiry will be sent directly to Beauty Lodge by Anna.</p>
+          <button class="btn btn-primary contact-submit" type="submit">Open Email to Send</button>
+          <p class="contact-form-note">This opens your email app with the event details addressed to Beauty Lodge by Anna. Review it, then press Send.</p>
         </form>
       </div>
     </div>
@@ -200,6 +196,6 @@
       </div>
     </div>
   </footer>
-<script src="script.js?v=4.1.0"></script>
+<script src="script.js?v=4.1.1"></script>
   <script>const year = document.getElementById("yr"); if (year) year.textContent = new Date().getFullYear();</script>
 </body></html>

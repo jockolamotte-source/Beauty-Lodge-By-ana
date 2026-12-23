@@ -36,7 +36,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="styles.css?v=4.1.0" />
+  <link rel="stylesheet" href="styles.css?v=4.1.1" />
 
   <style>
     /* Team page spacing and photo balance */
@@ -245,33 +245,10 @@
 
           <form
             class="contact-form"
-            action="https://formsubmit.co/beautylodgebyanna@gmail.com"
-            method="POST"
+            action="mailto:beautylodgebyanna@gmail.com"
+            method="GET"
+            data-mail-subject="New Beauty Lodge website inquiry"
           >
-            <input
-              type="hidden"
-              name="_subject"
-              value="New Beauty Lodge website inquiry"
-            />
-
-            <input
-              type="hidden"
-              name="_template"
-              value="table"
-            />
-
-            <input
-              type="hidden"
-              name="_next"
-              value="https://www.beautylodgebyanna.com/contact-success.html"
-            />
-
-            <input
-              type="hidden"
-              name="_autoresponse"
-              value="Thank you for contacting Beauty Lodge by Anna. We received your message and will follow up as soon as possible."
-            />
-
             <input
               class="contact-honeypot"
               type="text"
@@ -353,11 +330,11 @@
             </label>
 
             <button class="btn btn-primary contact-submit" type="submit">
-              Send Message
+              Open Email to Send
             </button>
 
             <p class="contact-form-note">
-              Your message will be sent directly to Beauty Lodge by Anna.
+              This opens your email app with your message addressed to Beauty Lodge by Anna. Review it, then press Send.
             </p>
 
           </form>
@@ -600,7 +577,7 @@
   </footer>
 
 
-  <script src="script.js?v=4.1.0"></script>
+  <script src="script.js?v=4.1.1"></script>
 
   <script>
     const year = document.getElementById("yr");
